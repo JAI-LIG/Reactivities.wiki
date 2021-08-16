@@ -5,13 +5,3 @@ Welcome to the Reactivities
 ### new way of updating
 
 there is new update on creating asdfasdfasdgasgasdfasdf
-asdf
-asdfasdfasdf
-
-asdfasdf
-assdf
-a56346
-
-sahjfdkhgkij
-sdfgeasdfasdfasdfasdfasdfasdfyuiyuio
-aasd
