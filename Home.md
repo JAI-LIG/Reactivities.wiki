@@ -4,7 +4,7 @@ Welcome to the Reactivities
 
 ### new way of updating
 
-there is new update on creating asdfasdfasdgasg
+there is new update on creating asdfasdfasdgasgasdfasdf
 asdf
 asdfasdfasdf
 
