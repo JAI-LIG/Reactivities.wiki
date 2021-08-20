@@ -1,0 +1,1 @@
+this is to test if wiki update can dectect newly created page
